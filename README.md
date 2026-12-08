@@ -1,4 +1,4 @@
-
+<img src="assets/banner.svg" width="100%" alt="Liara Freitas · Full Stack Developer" />
 
 ## 🧑‍💻 Olá! Eu sou Liara Freitas
 ### Desenvolvedora de Software Júnior | Back-End | Java | Spring Boot
